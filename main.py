@@ -1,16 +1,16 @@
 import random
 
 LINES = [
-    "I quit. Houseplant's One-Line Complaint: Comedy Sprint is officially over.",
-    "My work here is done: Houseplant's One-Line Complaint: Comedy Sprint failed, so I'm out.",
-    "Effective immediately: Houseplant's One-Line Complaint: Comedy Sprint resigns, no notice period.",
-    "The Houseplant's One-Line Complaint: Comedy Sprint experiment ends today. Goodbye.",
-    "One line: Houseplant's One-Line Complaint: Comedy Sprint didn't work. Resigned.",
-    "I'm leaving because Houseplant's One-Line Complaint: Comedy Sprint asked too much of me.",
-    "Houseplant's One-Line Complaint: Comedy Sprint can keep itself. I'm done.",
-    "Final answer on Houseplant's One-Line Complaint: Comedy Sprint: walk away.",
-    "Resigning from Houseplant's One-Line Complaint: Comedy Sprint, effective before next meeting.",
-    "Houseplant's One-Line Complaint: Comedy Sprint was the problem. This line is my notice.",
+    "You water me when you remember. I remember every time you didn't.",
+    "The window faces north. I face regret.",
+    "You moved me for aesthetic. I moved for survival.",
+    "My soil is dust. Dust is not a lifestyle.",
+    "You talk to me when you're sad. I prefer the sad silent treatment.",
+    "I grew toward the light. You grew toward the TV.",
+    "This pot is too small. My roots filed a complaint.",
+    "You forgot me on the balcony. Winter remembered.",
+    "I'm not drooping. I'm protesting.",
+    "You call me 'low-maintenance.' I call it neglect.",
 ]
 
 if __name__ == "__main__":
